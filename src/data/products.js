@@ -1,0 +1,68 @@
+const products = [
+  {
+    id: 1,
+    name: 'Tomatoes',
+    category: 'Vegetables',
+    price: 30,
+    unit: '500g',
+    stock: true,
+  },
+  {
+    id: 2,
+    name: 'Spinach',
+    category: 'Vegetables',
+    price: 25,
+    unit: '250g',
+    stock: true,
+  },
+  {
+    id: 3,
+    name: 'Bananas',
+    category: 'Fruits',
+    price: 45,
+    unit: 'Dozen',
+    stock: true,
+  },
+  {
+    id: 4,
+    name: 'Apples',
+    category: 'Fruits',
+    price: 120,
+    unit: '1 kg',
+    stock: true,
+  },
+  {
+    id: 5,
+    name: 'Whole Milk',
+    category: 'Dairy',
+    price: 60,
+    unit: '500 ml',
+    stock: true,
+  },
+  {
+    id: 6,
+    name: 'Paneer',
+    category: 'Dairy',
+    price: 90,
+    unit: '200g',
+    stock: false,
+  },
+  {
+    id: 7,
+    name: 'Brown Eggs',
+    category: 'Dairy',
+    price: 80,
+    unit: '6 pcs',
+    stock: true,
+  },
+  {
+    id: 8,
+    name: 'Coriander',
+    category: 'Herbs',
+    price: 15,
+    unit: 'Bunch',
+    stock: true,
+  },
+]
+
+export default products
